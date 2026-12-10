@@ -45,7 +45,7 @@ portal.
 
 ## Phase checklist
 
-- [x] Phase A — Audit & Plan (this document + `CLAUDE.md` + `TOKEN_USAGE.md`)
+- [x] Phase A — Audit & Plan (this document)
 - [x] Phase B — Foundation (tokens, typography, content model, header/footer)
 - [x] Phase C — Pages (Home, About, Services, Contact)
 - [x] Phase D — Responsive refinement (reviewed via breakpoint classes + code audit — see note on browser QA below)

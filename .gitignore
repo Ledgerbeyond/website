@@ -58,10 +58,6 @@ credentials.*
 *.tsbuildinfo
 next-env.d.ts
 
-# claude code tooling (local skill cache, not project source)
-/.agents/
-/.claude/
-
 # raw client-supplied source material (docx, duplicate logo exports) —
 # already integrated into src/content/site.ts and public/brand/
 /project data/
